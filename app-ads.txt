@@ -1,2 +1,4 @@
 google.com, pub-8004461294369614, DIRECT, f08c47fec0942fa0
 vungle.com, 6b11e7e3824b51cafc158fb8, DIRECT, c107d686becd2d77
+ironsrc.com, 706593, DIRECT
+OWNERDOMAIN=liseo-apps.github.io
