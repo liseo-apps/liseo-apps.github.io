@@ -82,7 +82,7 @@ async function tick(env) {
 
 /* ---- Nouvelle version de l'appli --------------------------------------
    Lit version.json du site. Quand versionCode y augmente, envoie UNE
-   notification « nouvelle version » au sujet w_all.
+   notification « nouvelle version » au sujet w_updates.
    Le tri se fait sur le telephone : PushService.updateNotice() n'affiche
    rien si vc <= la version installee. Donc les installs Play (meme code)
    ne voient rien, seuls les APK plus anciens sont prevenus.
@@ -109,7 +109,10 @@ async function checkVersion(env) {
   const { token, project } = await accessToken(env);
   const msg = {
     message: {
-      condition: "'w_all' in topics",
+      // w_updates : Push.sync() y abonne TOUS les telephones, quel que soit le reglage
+      // des alertes. w_all ne couvre que le mode « toute la Wallonie » : ceux qui suivent
+      // seulement leurs villes favorites sont sur w_namur, w_liege… et n'auraient rien recu.
+      condition: "'w_updates' in topics",
       data: {
         type: 'update',
         vc: String(vc),
