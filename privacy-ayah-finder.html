@@ -21,21 +21,22 @@ hr{border:0;border-top:1px solid var(--b);margin:40px 0}
 
 <section id="en">
 <h1>Privacy Policy</h1>
-<p class="m">Ayah Finder (Android app) · Last updated: 11 December 2026</p>
+<p class="m">Ayah Finder (Android app) · Last updated: 20 December 2026</p>
 
 <p>This policy explains how the Ayah Finder app ("the app") handles information. The app is published by Zouhair Larhemouchi, Belgium (the "developer"). Contact: <a href="mailto:liseo.apps@gmail.com">liseo.apps@gmail.com</a>.</p>
 
 <h2>1. Microphone and recognition of the recitation</h2>
 <p>The app uses the microphone only when you tap the detect button or turn on auto detection, to find which verse is being recited and, optionally, which reciter.</p>
 <ul>
-<li>The sound is passed to the <strong>speech recognition service installed on your phone</strong> (usually Google's). Depending on your phone, that service processes the audio on the device or sends it to Google under <a href="https://policies.google.com/privacy">Google's privacy policy</a>.</li>
+<li><strong>Quran recognition on your phone (since version 2.7):</strong> by default, the sound is analysed <strong>entirely on your device</strong> by a recognition model specialised in Quran recitation (Tilawa, open source). The model is downloaded once from tilawa.dev and stored in the app's own storage. The sound is never sent over the Internet, and the app turns off the model's usage statistics.</li>
+<li>If this model is not available yet (for example while it is downloading) or if you turn it off in the settings, the sound is passed to the <strong>speech recognition service installed on your phone</strong> (usually Google's). Depending on your phone, that service processes the audio on the device or sends it to Google under <a href="https://policies.google.com/privacy">Google's privacy policy</a>.</li>
 <li>The app only receives the recognised Arabic text and compares it with the Quran <strong>on your device</strong>.</li>
 <li>To recognise the reciter, the app keeps the last seconds of sound in the phone's memory and compares the voice with reference recitations <strong>on your device</strong>. This sound is never saved to a file and never sent to the developer.</li>
 <li>The developer never receives, stores or listens to your audio.</li>
 </ul>
 
 <h2>2. Internet content</h2>
-<p>The app downloads public content: verse-by-verse recitations (EveryAyah.com), full-surah recitations and reciter lists (mp3quran.net), tafsir and extra translations (QuranEnc.com, api.alquran.cloud) and tajweed colours (api.alquran.cloud). These services only receive the technical request (IP address and the verse or file requested). No identifier, location or contact is sent.</p>
+<p>The app downloads public content: verse-by-verse recitations (EveryAyah.com), full-surah recitations, reciter lists and verse timings (mp3quran.net), the Quran recognition model (tilawa.dev), tafsir and extra translations (QuranEnc.com, api.alquran.cloud) and tajweed colours (api.alquran.cloud). These services only receive the technical request (IP address and the verse or file requested). No identifier, location or contact is sent.</p>
 <p><strong>Offline listening:</strong> if you choose "Listen offline", the app downloads the recitation files of the selected reciter from these same services and saves them in the app's own storage on your phone. You can delete them at any time in the app; they are also removed when you uninstall it.</p>
 
 <h2>3. Advertising</h2>
@@ -44,7 +45,7 @@ hr{border:0;border-top:1px solid var(--b);margin:40px 0}
 <p>The app shows a small banner with selected products (Islamic items and useful gadgets). Tapping it opens AliExpress in your browser through an <strong>affiliate link</strong>: if you buy, the developer may receive a small commission, at no extra cost to you. AliExpress's own privacy policy then applies. The banner does not use your advertising ID and the app shares no personal data with AliExpress. The list of products is downloaded from this website.</p>
 
 <h2>4. Data stored by the app</h2>
-<p>Detection history, bookmarks, last reading position, settings, downloaded translations and reference voices are stored <strong>only on your device</strong>. You can delete the history in the app, and all data is deleted when you clear the app's data or uninstall it.</p>
+<p>Detection history, bookmarks, last reading position, settings, downloaded translations, reference voices and the Quran recognition model are stored <strong>only on your device</strong>. You can delete the history in the app, and all data is deleted when you clear the app's data or uninstall it.</p>
 
 <h2>5. Feedback by e-mail</h2>
 <p>The "Give feedback" and "Wrong verse? Tell us" buttons open your own e-mail app with a pre-filled message to liseo.apps@gmail.com (app version, Android version, phone model and, for a wrong verse, the detected reference). Nothing is sent automatically: you see the message and choose whether to send it. If you send it, the developer receives your e-mail address and your message, and uses them only to answer you and improve the app.</p>
@@ -66,21 +67,22 @@ hr{border:0;border-top:1px solid var(--b);margin:40px 0}
 
 <section id="fr">
 <h1>Politique de confidentialité</h1>
-<p class="m">Ayah Finder (application Android) · Dernière mise à jour : 11 décembre 2026</p>
+<p class="m">Ayah Finder (application Android) · Dernière mise à jour : 20 décembre 2026</p>
 
 <p>Cette politique explique comment l'application Ayah Finder (« l'application ») traite les informations. L'application est éditée par Zouhair Larhemouchi, Belgique (le « développeur »). Contact : <a href="mailto:liseo.apps@gmail.com">liseo.apps@gmail.com</a>.</p>
 
 <h2>1. Micro et reconnaissance de la récitation</h2>
 <p>L'application utilise le micro uniquement quand vous touchez le bouton de détection ou activez la détection auto, pour trouver le verset récité et, si vous le souhaitez, le récitateur.</p>
 <ul>
-<li>Le son est transmis au <strong>service de reconnaissance vocale installé sur votre téléphone</strong> (en général celui de Google). Selon le téléphone, ce service traite le son sur l'appareil ou l'envoie à Google, selon la <a href="https://policies.google.com/privacy">politique de confidentialité de Google</a>.</li>
+<li><strong>Reconnaissance du Coran sur le téléphone (depuis la version 2.7) :</strong> par défaut, le son est analysé <strong>entièrement sur votre téléphone</strong> par un modèle de reconnaissance spécialisé dans la récitation du Coran (Tilawa, open source). Le modèle est téléchargé une seule fois depuis tilawa.dev et enregistré dans l'espace de stockage propre à l'application. Le son n'est jamais envoyé sur Internet, et l'application désactive les statistiques d'utilisation du modèle.</li>
+<li>Si ce modèle n'est pas encore disponible (par exemple pendant son téléchargement) ou si vous le désactivez dans les réglages, le son est transmis au <strong>service de reconnaissance vocale installé sur votre téléphone</strong> (en général celui de Google). Selon le téléphone, ce service traite le son sur l'appareil ou l'envoie à Google, selon la <a href="https://policies.google.com/privacy">politique de confidentialité de Google</a>.</li>
 <li>L'application reçoit seulement le texte arabe reconnu et le compare au Coran <strong>sur votre téléphone</strong>.</li>
 <li>Pour reconnaître le récitateur, l'application garde les dernières secondes de son dans la mémoire du téléphone et compare la voix à des récitations de référence <strong>sur votre téléphone</strong>. Ce son n'est jamais enregistré dans un fichier ni envoyé au développeur.</li>
 <li>Le développeur ne reçoit, ne conserve et n'écoute jamais votre son.</li>
 </ul>
 
 <h2>2. Contenus Internet</h2>
-<p>L'application télécharge des contenus publics : récitations verset par verset (EveryAyah.com), récitations de sourates complètes et listes de récitateurs (mp3quran.net), tafsir et traductions supplémentaires (QuranEnc.com, api.alquran.cloud) et couleurs du tajwid (api.alquran.cloud). Ces services reçoivent seulement la demande technique (adresse IP, verset ou fichier demandé). Aucun identifiant, aucune position, aucun contact n'est envoyé.</p>
+<p>L'application télécharge des contenus publics : récitations verset par verset (EveryAyah.com), récitations de sourates complètes, listes de récitateurs et minutage des versets (mp3quran.net), le modèle de reconnaissance du Coran (tilawa.dev), tafsir et traductions supplémentaires (QuranEnc.com, api.alquran.cloud) et couleurs du tajwid (api.alquran.cloud). Ces services reçoivent seulement la demande technique (adresse IP, verset ou fichier demandé). Aucun identifiant, aucune position, aucun contact n'est envoyé.</p>
 <p><strong>Écoute hors ligne :</strong> si vous choisissez « Écouter hors ligne », l'application télécharge les fichiers de récitation du récitateur choisi depuis ces mêmes services et les enregistre dans l'espace de stockage propre à l'application sur votre téléphone. Vous pouvez les supprimer à tout moment dans l'application ; ils sont aussi supprimés si vous la désinstallez.</p>
 
 <h2>3. Publicité</h2>
@@ -89,7 +91,7 @@ hr{border:0;border-top:1px solid var(--b);margin:40px 0}
 <p>L'application affiche une petite bannière avec des produits choisis (articles islamiques et gadgets utiles). En la touchant, AliExpress s'ouvre dans votre navigateur via un <strong>lien affilié</strong> : si vous achetez, le développeur peut recevoir une petite commission, sans coût supplémentaire pour vous. La politique de confidentialité d'AliExpress s'applique alors. La bannière n'utilise pas votre identifiant publicitaire et l'application ne partage aucune donnée personnelle avec AliExpress. La liste des produits est téléchargée depuis ce site.</p>
 
 <h2>4. Données conservées par l'application</h2>
-<p>L'historique des détections, les favoris, la dernière position de lecture, les réglages, les traductions téléchargées et les voix de référence sont conservés <strong>uniquement sur votre téléphone</strong>. Vous pouvez effacer l'historique dans l'application, et toutes les données sont supprimées si vous effacez les données de l'application ou la désinstallez.</p>
+<p>L'historique des détections, les favoris, la dernière position de lecture, les réglages, les traductions téléchargées, les voix de référence et le modèle de reconnaissance du Coran sont conservés <strong>uniquement sur votre téléphone</strong>. Vous pouvez effacer l'historique dans l'application, et toutes les données sont supprimées si vous effacez les données de l'application ou la désinstallez.</p>
 
 <h2>5. Avis par e-mail</h2>
 <p>Les boutons « Donner mon avis » et « Mauvais verset ? Dites-le-nous » ouvrent votre propre application e-mail avec un message prérempli vers liseo.apps@gmail.com (version de l'application, version d'Android, modèle du téléphone et, pour un mauvais verset, la référence détectée). Rien n'est envoyé automatiquement : vous voyez le message et décidez de l'envoyer ou non. Si vous l'envoyez, le développeur reçoit votre adresse e-mail et votre message, et ne les utilise que pour vous répondre et améliorer l'application.</p>
